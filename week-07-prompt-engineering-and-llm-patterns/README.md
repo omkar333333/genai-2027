@@ -1,7 +1,7 @@
 # Week 7: Prompt Engineering, Structured Outputs & LLM Patterns
 
 > Month 2, Week 7 — 2027 Generative AI Engineer Roadmap  
-> Day-by-day notebooks: [`week7/`](./week7) (`day1` → `day7`)
+> Day-by-day notebooks: [`week-07-prompt-engineering-and-llm-patterns/`](.) (`day1` → `day7`)
 
 ## TL;DR
 

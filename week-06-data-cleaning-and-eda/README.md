@@ -1,7 +1,7 @@
 # Week 6: Data Handling, Cleaning, EDA & Dataset Prep
 
 > Month 2, Week 6 — 2027 Generative AI Engineer Roadmap  
-> Day-by-day notebooks: [`week6/`](./week6) (`day1` → `day7`)
+> Day-by-day notebooks: [`week-06-data-cleaning-and-eda/`](.) (`day1` → `day7`)
 
 ## TL;DR
 

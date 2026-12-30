@@ -2,20 +2,20 @@
 
 6-month **Generative AI Engineer** roadmap (2027) — day-by-day hands-on Python notebooks, cheat sheets, and mini projects built from scratch using the Python standard library.
 
-## Progress Tracker
+## Roadmap & Progress Tracker
 
-| Week | Topics | Notebooks | Cheat Sheet | Status |
+| Week | Folder | Focus | Cheat Sheet | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **Week 1** | Python Basics: Variables, Types, Operators, f-strings, Conditionals, Loops | [`week1/`](./week1) | [week1_python_basics.md](./week1_python_basics.md) | Done |
-| **Week 2** | Data Structures (`list`, `tuple`, `set`, `dict`), Comprehensions, Functions | [`week2/`](./week2) | [week2_data_structures_and_functions.md](./week2_data_structures_and_functions.md) | Done |
-| **Week 3** | File I/O, `pathlib`, JSON/JSONL/CSV, Exceptions, Backoff, Stdlib, `venv` & `.env` | [`week3/`](./week3) | [week3_files_errors_and_modules.md](./week3_files_errors_and_modules.md) | Done |
-| **Week 4** | OOP, `@dataclass`, Logging, Unit Testing (`unittest`/`pytest`), REST APIs, `asyncio` | [`week4/`](./week4) | [week4_oop_testing_apis_async.md](./week4_oop_testing_apis_async.md) | Done |
-| **Week 5** | Vectors, Matrices, Cosine Similarity, TF-IDF, Softmax, Temperature & Sampling | [`week5/`](./week5) | [week5_math_and_embeddings.md](./week5_math_and_embeddings.md) | Done |
-| **Week 6** | Tabular Data, Cleaning, IQR Outliers, Joins/GroupBy, Text/BPE, Stratified Splits | [`week6/`](./week6) | [week6_data_and_eda.md](./week6_data_and_eda.md) | Done |
-| **Week 7** | Prompt Engineering, Structured Outputs, Guardrails, Streaming, Caching, A/B Eval | [`week7/`](./week7) | [week7_prompting_and_llm_patterns.md](./week7_prompting_and_llm_patterns.md) | Done |
+| **Week 1** | [`week-01-python-basics/`](./week-01-python-basics) | Variables, Types, Operators, f-strings, Conditionals, Loops | [README](./week-01-python-basics/README.md) | Done |
+| **Week 2** | [`week-02-data-structures-and-functions/`](./week-02-data-structures-and-functions) | Lists, Tuples, Sets, Dicts, Comprehensions, Functions | [README](./week-02-data-structures-and-functions/README.md) | Done |
+| **Week 3** | [`week-03-files-errors-and-modules/`](./week-03-files-errors-and-modules) | File I/O, `pathlib`, JSON/JSONL/CSV, Exceptions, `venv`, `.env` | [README](./week-03-files-errors-and-modules/README.md) | Done |
+| **Week 4** | [`week-04-oop-testing-apis-and-async/`](./week-04-oop-testing-apis-and-async) | OOP, `@dataclass`, Logging, `unittest`/`pytest`, REST APIs, `asyncio` | [README](./week-04-oop-testing-apis-and-async/README.md) | Done |
+| **Week 5** | [`week-05-math-vectors-and-embeddings/`](./week-05-math-vectors-and-embeddings) | Vectors, Matrices, Cosine Similarity, TF-IDF, Softmax & Sampling | [README](./week-05-math-vectors-and-embeddings/README.md) | Done |
+| **Week 6** | [`week-06-data-cleaning-and-eda/`](./week-06-data-cleaning-and-eda) | Tabular Data, Cleaning, IQR Outliers, Joins, Text/BPE, Stratified Splits | [README](./week-06-data-cleaning-and-eda/README.md) | Done |
+| **Week 7** | [`week-07-prompt-engineering-and-llm-patterns/`](./week-07-prompt-engineering-and-llm-patterns) | Prompting, Structured Outputs, Guardrails, Streaming, Caching, A/B Eval | [README](./week-07-prompt-engineering-and-llm-patterns/README.md) | Done |
 
-## Highlights & Mini Projects
-- **Week 1:** Menu-driven CLI Calculator & reproducible Number-Guessing Game
+## Mini Projects Built
+- **Week 1:** Menu-driven CLI Calculator & reproducible Number-Guessing Game (+ [all-in-one revision notebook](./week-01-python-basics/week1_all_in_one_revision.ipynb))
 - **Week 2:** In-Memory Chat History Manager & Pre-RAG Keyword Search Engine
 - **Week 3:** Persistent Chat Logger (`JSON` + `JSONL`) & Document Ingestion Pipeline (`SHA-256` dedup)
 - **Week 4:** Mini Async LLM Client Wrapper (`429` retries + semaphore) & Tool-Calling Agent Loop
@@ -24,9 +24,8 @@
 - **Week 7:** Prompt A/B Eval Harness (`valid_json_rate`, `accuracy`, `tokens`, `cost`)
 
 ## Quick Start
-1. Clone the repo:
-   ```bash
-   git clone https://github.com/omkar333333/genai-2027.git
-   cd genai-2027
-   ```
-2. Open any notebook in VS Code or Jupyter (`Shift + Enter` to run). All Week 1–7 notebooks run with Python 3.11+ standard library only — no extra installs required!
+```bash
+git clone https://github.com/omkar333333/genai-2027.git
+cd genai-2027
+```
+Open any `.ipynb` file in VS Code or Jupyter and press `Shift + Enter`. All Week 1–7 notebooks run with Python 3.11+ standard library only — no extra installs required!

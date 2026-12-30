@@ -1,7 +1,7 @@
 # Week 1: Python & Programming Fundamentals
 
 > Month 1, Week 1 — 2027 Generative AI Engineer Roadmap  
-> Companion notebook: [`week1_python_basics.ipynb`](./week1_python_basics.ipynb)
+> Companion notebook: [`week1_all_in_one_revision.ipynb`](./week1_all_in_one_revision.ipynb)
 
 ## TL;DR
 

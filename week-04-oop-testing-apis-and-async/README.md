@@ -1,7 +1,7 @@
 # Week 4: OOP, Logging, Unit Testing, HTTP/APIs & Async Basics
 
 > Month 1, Week 4 — 2027 Generative AI Engineer Roadmap  
-> Day-by-day notebooks: [`week4/`](./week4) (`day1` → `day7`)
+> Day-by-day notebooks: [`week-04-oop-testing-apis-and-async/`](.) (`day1` → `day7`)
 
 ## TL;DR
 

@@ -1,7 +1,7 @@
 # Week 2: Data Structures & Functions
 
 > Month 1, Week 2 — 2027 Generative AI Engineer Roadmap  
-> Day-by-day notebooks: [`week2/`](./week2) (`day1` → `day7`)
+> Day-by-day notebooks: [`week-02-data-structures-and-functions/`](.) (`day1` → `day7`)
 
 ## TL;DR
 

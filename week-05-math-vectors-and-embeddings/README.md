@@ -1,7 +1,7 @@
 # Week 5: Vectors, Matrices, Embeddings & Sampling Math
 
 > Month 2, Week 5 — 2027 Generative AI Engineer Roadmap  
-> Day-by-day notebooks: [`week5/`](./week5) (`day1` → `day7`)
+> Day-by-day notebooks: [`week-05-math-vectors-and-embeddings/`](.) (`day1` → `day7`)
 
 ## TL;DR
 

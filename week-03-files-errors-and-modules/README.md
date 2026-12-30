@@ -1,7 +1,7 @@
 # Week 3: Files, JSON/CSV, Exceptions, Modules & Setup
 
 > Month 1, Week 3 — 2027 Generative AI Engineer Roadmap  
-> Day-by-day notebooks: [`week3/`](./week3) (`day1` → `day7`)
+> Day-by-day notebooks: [`week-03-files-errors-and-modules/`](.) (`day1` → `day7`)
 
 ## TL;DR
 
