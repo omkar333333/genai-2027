@@ -1,0 +1,22 @@
+# Python & Jupyter
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Secrets & local environment
+.env
+.env.local
+*.key
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Empty standalone git repos (no commits)
+cli-calculator/
+number-guessing-game/
