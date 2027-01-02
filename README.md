@@ -1,12 +1,12 @@
 # genai-2027
 
 [![Validate Notebooks](https://github.com/omkar333333/genai-2027/actions/workflows/validate-notebooks.yml/badge.svg)](https://github.com/omkar333333/genai-2027/actions/workflows/validate-notebooks.yml)
-![Progress](https://img.shields.io/badge/Progress-7%2F24_Weeks_Complete-brightgreen)
+![Progress](https://img.shields.io/badge/Progress-8%2F24_Weeks_Complete-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 6-month (**24-week**) **Generative AI Engineer Roadmap (2027)** — transparent, day-by-day Python notebooks, cheat sheets, and mini projects built from scratch.
 
-> **Current Status:** **Weeks 1–7 completed** (**49 day-by-day notebooks** + cheat sheets, all runnable with Python 3.11+ standard library only). **Weeks 8–24 are planned** and clearly marked below.
+> **Current Status:** **Weeks 1–8 completed** (**56 day-by-day notebooks** + revision notebook & cheat sheets, all runnable with Python 3.11+ standard library only). **Weeks 9–24 are planned** and clearly marked below.
 
 ---
 
@@ -14,7 +14,7 @@
 
 ```mermaid
 flowchart LR
-    M1["Month 1 (Wks 1-4)\nPython & Engineering\nDONE"] --> M2["Month 2 (Wks 5-8)\nMath, Data, Prompting & RAG\nIN PROGRESS (7/8)"]
+    M1["Month 1 (Wks 1-4)\nPython & Engineering\nDONE"] --> M2["Month 2 (Wks 5-8)\nMath, Data, Prompting & RAG\nDONE (4/4)"]
     M2 --> M3["Month 3 (Wks 9-12)\nReal LLM APIs & Production RAG\nPLANNED"]
     M3 --> M4["Month 4 (Wks 13-16)\nFine-Tuning, LoRA & Evals\nPLANNED"]
     M4 --> M5["Month 5 (Wks 17-20)\nAgents, Tools & MCP\nPLANNED"]
@@ -33,13 +33,13 @@ flowchart LR
 | **3** | [`week-03-files-errors-and-modules/`](./week-03-files-errors-and-modules) | File I/O, `pathlib`, JSON/JSONL/CSV, exceptions, backoff, stdlib, `venv`/`.env`; built chat logger & doc ingestion | ✅ Done |
 | **4** | [`week-04-oop-testing-apis-and-async/`](./week-04-oop-testing-apis-and-async) | OOP, `@dataclass`, structured logging, `unittest`/`pytest`, REST APIs, `asyncio`; built async LLM wrapper & agent loop | ✅ Done |
 
-### Month 2 — Math, Data, Prompting & RAG Foundations (In Progress: 3/4)
+### Month 2 — Math, Data, Prompting & RAG Foundations (Completed: 4/4)
 | Week | Folder | Learning Outcomes | Status |
 | :---: | :--- | :--- | :---: |
 | **5** | [`week-05-math-vectors-and-embeddings/`](./week-05-math-vectors-and-embeddings) | Vectors, matrices, cosine similarity, TF-IDF, stable softmax & sampling; built `MiniVectorStore` & token sampler | ✅ Done |
 | **6** | [`week-06-data-cleaning-and-eda/`](./week-06-data-cleaning-and-eda) | Tabular EDA, missing values, IQR outliers, joins, text/BPE, stratified splits; built eval dataset builder | ✅ Done |
 | **7** | [`week-07-prompt-engineering-and-llm-patterns/`](./week-07-prompt-engineering-and-llm-patterns) | Context budgeting, few-shot/CoT, JSON validation, guardrails, streaming, caching; built Prompt A/B eval harness | ✅ Done |
-| **8** | *(planned — previewed in [`rag-from-scratch`](https://github.com/omkar333333/rag-from-scratch))* | End-to-end RAG architecture, Okapi BM25, Hybrid RRF, `Recall@K` & `MRR` evaluation | ⏳ Planned |
+| **8** | [`week-08-rag-architecture-and-evaluation/`](./week-08-rag-architecture-and-evaluation) | Simple, beginner-friendly pure-Python RAG: chunking with overlap, word match, TF-IDF, BM25, 4D vector cosine search, category pre-filter, Hybrid RRF, duplicate removal, prompt safety, citation check, `Hit@K`/`Recall@K`/`MRR`; built `SimpleRAG` pipeline (5 `assert` tests) | ✅ Done |
 
 ### Month 3 — Real LLM APIs, Vector DBs & Production RAG (Planned: 0/4)
 | Week | Topic | Planned Outcome | Status |
@@ -76,14 +76,14 @@ flowchart LR
 ---
 
 ## Automated Validation
-A GitHub Actions workflow (`.github/workflows/validate-notebooks.yml`) validates that **every `.ipynb` file** across `week-01` through `week-07` is valid JSON and compiles cleanly with Python 3.11 syntax checks on every push & PR.
+A GitHub Actions workflow (`.github/workflows/validate-notebooks.yml`) validates that **every `.ipynb` file** across `week-01` through `week-08` is valid JSON and compiles cleanly with Python 3.11 syntax checks on every push & PR.
 
 ## Quick Start
 ```bash
 git clone https://github.com/omkar333333/genai-2027.git
 cd genai-2027
 ```
-Open any `.ipynb` file in VS Code or Jupyter and press `Shift + Enter`. All completed Week 1–7 notebooks run with Python 3.11+ standard library only — no extra installs required!
+Open any `.ipynb` file in VS Code or Jupyter and press `Shift + Enter`. All completed Week 1–8 notebooks run with Python 3.11+ standard library only — no extra installs required!
 
 ## Companion Repo & License
 - Standalone pure-Python RAG repo: [`rag-from-scratch`](https://github.com/omkar333333/rag-from-scratch)
